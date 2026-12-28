@@ -18,15 +18,15 @@ My name is Rithish Dharanidharan. I am a Class 12 student in Sharjah, United Ara
 
 **1. [Watch the video first](https://r1th1shwork.github.io/WAM-Project-Phantom/).** Four minutes. If the player does not open, [download it here](WAM-Project-Phantom-video.mp4).
 
-**2. [Read the master document](docs/WAM-Project-Phantom-Master-Document.pdf).** 233 pages. Pages 3 to 6 answer the four things that matter most, with proof.
+**2. [Read the master document](docs/WAM-Project-Phantom-Master-Document.pdf).** 234 pages. Pages 3 to 7 answer the four things that matter most, with a page of proof.
 
 **3. Check anything you like** in the folders below.
 
 | If you have | Open |
 |---|---|
 | 4 minutes | [The video](https://r1th1shwork.github.io/WAM-Project-Phantom/) |
-| 10 minutes | [The master document](docs/WAM-Project-Phantom-Master-Document.pdf), pages 3 to 21 |
-| More time | The rest of the same document, with an index on page 22 |
+| 10 minutes | [The master document](docs/WAM-Project-Phantom-Master-Document.pdf), pages 3 to 22 |
+| More time | The rest of the same document, with an index on page 23 |
 | A doubt | [All 28 test videos](evidence/videos), sorted, with a note on each one |
 
 **On this page:** [Why](#why-i-am-doing-this) · [More than the air](#more-than-the-air) · [How it works](#how-it-works) · [My story](#how-it-happened) · [The aircraft](#the-aircraft) · [Sustainability](#sustainability) · [Cost](#what-it-costs-and-what-it-replaces) · [The brain](#the-brain) · [Simulation](#simulation) · [What is true today](#what-is-true-today) · [What went wrong](#what-went-wrong) · [What comes next](#what-comes-next) · [Folders](#folders) · [Run it](#run-it)
