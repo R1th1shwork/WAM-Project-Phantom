@@ -9,7 +9,7 @@ You do not need to know GitHub or write code. Click a link, look, and press Back
 2. Read the table [What is true today](README.md#what-is-true-today).
 
 **I have 15 minutes**
-1. Read pages 3 to 17 of [the master document](docs/WAM-Project-Phantom-Master-Document.pdf). The full document starts on page 18.
+1. Read pages 3 to 21 of [the master document](docs/WAM-Project-Phantom-Master-Document.pdf). The full document starts on page 22.
 2. Watch [the first flight](evidence/videos/flight/01-first-flight-18-january-2026.mp4) and [the cup test](evidence/videos/live_data/01-cup-test.mp4).
 3. Open one drawing, such as [WAM-2](blueprints/WAM-2.pdf).
 
